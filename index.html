@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DAK Haberleşme - Profesyonel altyapı ve iletişim çözümleri">
+    <meta name="theme-color" content="#0066cc">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>DAK Haberleşme | Profesyonel İletişim Çözümleri</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://images.unsplash.com">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <img src="logo.png" alt="DAK Haberleşme Logo" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div style="display:none; align-items:center; gap:10px;">
+                            <i class="fas fa-satellite-dish"></i>
+                            <span>DAK</span>
+                        </div>
+                    </div>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#anasayfa" class="nav-link active">Ana Sayfa</a></li>
+                        <li><a href="#hizmetler" class="nav-link">Hizmetlerimiz</a></li>
+                        <li><a href="#projeler" class="nav-link">Projelerimiz</a></li>
+                        <li><a href="#hakkimizda" class="nav-link">Hakkımızda</a></li>
+                        <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+                    </ul>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="anasayfa">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">DAK Haberleşme</h1>
+            <p class="hero-subtitle">Geleceğin İletişim Altyapısını Bugünden İnşa Ediyoruz</p>
+            <div class="hero-buttons">
+                <a href="#hizmetler" class="btn btn-primary">Hizmetlerimiz</a>
+                <a href="#iletisim" class="btn btn-secondary">İletişime Geçin</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="hizmetler">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hizmetlerimiz</h2>
+                <p class="section-subtitle">Telekomünikasyon sektöründe kapsamlı çözümler sunuyoruz</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Fiber Optik Altyapı</h3>
+                    <p>Yüksek hızlı internet altyapısı kurulumu ve bakımı. Fiber optik kablolama sistemleri ile güvenilir bağlantı sağlıyoruz.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tower-cell"></i>
+                    </div>
+                    <h3>Baz İstasyonu Kurulumu</h3>
+                    <p>Mobil iletişim altyapısı için baz istasyonu kurulum ve entegrasyon hizmetleri. 4G ve 5G teknolojileri desteği.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cable-car"></i>
+                    </div>
+                    <h3>Kablo Döşeme</h3>
+                    <p>Yer altı ve yer üstü kablo döşeme işlemleri. Profesyonel ekipman ve deneyimli kadromuzla hızlı teslimat.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-satellite"></i>
+                    </div>
+                    <h3>Uydu Sistemleri</h3>
+                    <p>Uydu haberleşme sistemleri kurulumu ve bakımı. VSAT ve uydu internet çözümleri.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Bakım & Onarım</h3>
+                    <p>7/24 teknik destek ve bakım hizmetleri. Arıza giderme ve sistem optimizasyonu.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Proje Yönetimi</h3>
+                    <p>Baştan sona proje yönetimi ve danışmanlık. Planlama, uygulama ve devreye alma hizmetleri.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-project-diagram"></i>
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Tamamlanan Proje</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Mutlu Müşteri</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <div class="stat-number" data-target="45">0</div>
+                    <div class="stat-label">Şehir</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-award"></i>
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Yıllık Deneyim</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projeler">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projelerimiz</h2>
+                <p class="section-subtitle">Gerçekleştirdiğimiz başarılı projelerden örnekler</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop" alt="Fiber Optik Projesi">
+                        <div class="project-overlay">
+                            <h3>Fiber Optik Şehir Altyapısı</h3>
+                            <p>15.000 haneli yerleşim alanı için fiber optik altyapı kurulumu</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&h=600&fit=crop" alt="Baz İstasyonu">
+                        <div class="project-overlay">
+                            <h3>5G Baz İstasyonu Ağı</h3>
+                            <p>Metropol alanda 50 nokta 5G baz istasyonu kurulumu</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0?w=800&h=600&fit=crop" alt="Kurumsal Çözümler">
+                        <div class="project-overlay">
+                            <h3>Kurumsal Kampüs Ağı</h3>
+                            <p>Teknoloji kampüsü için entegre iletişim altyapısı</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop" alt="Uydu Sistemi">
+                        <div class="project-overlay">
+                            <h3>Uydu Haberleşme Sistemi</h3>
+                            <p>Uzak bölge için uydu internet ve haberleşme çözümü</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="hakkimizda">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&h=800&fit=crop" alt="DAK Ekibi">
+                </div>
+                <div class="about-text">
+                    <h2>Hakkımızda</h2>
+                    <p class="lead">DAK Haberleşme olarak, sektörde 15 yılı aşkın deneyimimizle Türkiye'nin önde gelen telekomünikasyon taşeron firmalarından biriyiz.</p>
+                    <p>Fiber optik altyapı, baz istasyonu kurulumu, kablo döşeme ve uydu sistemleri gibi geniş bir yelpazede hizmet sunuyoruz. Deneyimli teknik kadromuz ve modern ekipmanlarımızla projelerinizi zamanında ve kaliteli bir şekilde tamamlıyoruz.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Profesyonel Ekip</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Modern Teknoloji</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Zamanında Teslimat</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>7/24 Destek</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="iletisim">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">İletişim</h2>
+                <p class="section-subtitle">Projeleriniz için bizimle iletişime geçin</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Adres</h3>
+                        <p>Örnek Mahallesi, Teknoloji Caddesi No:123<br>İstanbul, Türkiye</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Telefon</h3>
+                        <p>+90 (212) 555 01 23<br>+90 (532) 555 01 23</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>E-posta</h3>
+                        <p>info@daktelecom.com<br>destek@daktelecom.com</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Çalışma Saatleri</h3>
+                        <p>Pazartesi - Cuma: 08:00 - 18:00<br>Cumartesi: 09:00 - 14:00</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Ad Soyad</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">E-posta</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" required>
+                            <label for="phone">Telefon</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Mesajınız</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Gönder</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="logo.png" alt="DAK Logo" style="width: 120px; height: auto; margin-bottom: 15px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div style="display:none; align-items:center; gap:10px;">
+                            <i class="fas fa-satellite-dish"></i>
+                            <span>DAK Haberleşme</span>
+                        </div>
+                    </div>
+                    <p>Geleceğin iletişim altyapısını bugünden inşa ediyoruz. Profesyonel çözümler, güvenilir hizmet.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Hızlı Linkler</h3>
+                    <ul>
+                        <li><a href="#anasayfa">Ana Sayfa</a></li>
+                        <li><a href="#hizmetler">Hizmetlerimiz</a></li>
+                        <li><a href="#projeler">Projelerimiz</a></li>
+                        <li><a href="#hakkimizda">Hakkımızda</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Hizmetler</h3>
+                    <ul>
+                        <li><a href="#">Fiber Optik Altyapı</a></li>
+                        <li><a href="#">Baz İstasyonu</a></li>
+                        <li><a href="#">Kablo Döşeme</a></li>
+                        <li><a href="#">Uydu Sistemleri</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>İletişim</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> İstanbul, Türkiye</li>
+                        <li><i class="fas fa-phone"></i> +90 (212) 555 01 23</li>
+                        <li><i class="fas fa-envelope"></i> info@daktelecom.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DAK Haberleşme. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
