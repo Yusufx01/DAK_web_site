@@ -24,7 +24,7 @@
             <div class="container">
                 <div class="nav-wrapper">
                     <div class="logo">
-                        <img src="logo.png" alt="DAK Haberleşme Logo" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <img src="logo.png" alt="DAK Haberleşme Logo" class="logo-image" decoding="async" fetchpriority="high" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                         <div style="display:none; align-items:center; gap:10px;">
                             <i class="fas fa-satellite-dish"></i>
                             <span>DAK</span>
@@ -155,7 +155,7 @@
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop" alt="Fiber Optik Projesi">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop" alt="Fiber Optik Projesi" loading="lazy" decoding="async" fetchpriority="low">
                         <div class="project-overlay">
                             <h3>Fiber Optik Şehir Altyapısı</h3>
                             <p>15.000 haneli yerleşim alanı için fiber optik altyapı kurulumu</p>
@@ -164,7 +164,7 @@
                 </div>
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&h=600&fit=crop" alt="Baz İstasyonu">
+                        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&h=600&fit=crop" alt="Baz İstasyonu" loading="lazy" decoding="async" fetchpriority="low">
                         <div class="project-overlay">
                             <h3>5G Baz İstasyonu Ağı</h3>
                             <p>Metropol alanda 50 nokta 5G baz istasyonu kurulumu</p>
@@ -173,7 +173,7 @@
                 </div>
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0?w=800&h=600&fit=crop" alt="Kurumsal Çözümler">
+                        <img src="https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0?w=800&h=600&fit=crop" alt="Kurumsal Çözümler" loading="lazy" decoding="async" fetchpriority="low">
                         <div class="project-overlay">
                             <h3>Kurumsal Kampüs Ağı</h3>
                             <p>Teknoloji kampüsü için entegre iletişim altyapısı</p>
@@ -182,7 +182,7 @@
                 </div>
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop" alt="Uydu Sistemi">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop" alt="Uydu Sistemi" loading="lazy" decoding="async" fetchpriority="low">
                         <div class="project-overlay">
                             <h3>Uydu Haberleşme Sistemi</h3>
                             <p>Uzak bölge için uydu internet ve haberleşme çözümü</p>
@@ -198,7 +198,7 @@
         <div class="container">
             <div class="about-content">
                 <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&h=800&fit=crop" alt="DAK Ekibi">
+                    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&h=800&fit=crop" alt="DAK Ekibi" loading="lazy" decoding="async" fetchpriority="low">
                 </div>
                 <div class="about-text">
                     <h2>Hakkımızda</h2>
@@ -257,26 +257,22 @@
                         <p>Pazartesi - Cuma: 08:00 - 18:00<br>Cumartesi: 09:00 - 14:00</p>
                     </div>
                 </div>
-                <div class="contact-form">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" required>
-                            <label for="name">Ad Soyad</label>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" required>
-                            <label for="email">E-posta</label>
-                        </div>
-                        <div class="form-group">
-                            <input type="tel" id="phone" name="phone" required>
-                            <label for="phone">Telefon</label>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                            <label for="message">Mesajınız</label>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Gönder</button>
-                    </form>
+                <div class="contact-cta">
+                    <h3>Projelerinize Özel Çözümler</h3>
+                    <p>Teknik keşif, altyapı planlama ve saha operasyonlarına dair tüm ihtiyaçlarınız için uzman ekiplerimiz hızlı aksiyon alır.</p>
+                    <ul class="cta-list">
+                        <li><i class="fas fa-check"></i> Aynı gün keşif ve planlama desteği</li>
+                        <li><i class="fas fa-check"></i> 7/24 saha koordinasyon ekibi</li>
+                        <li><i class="fas fa-check"></i> Bölgesel operasyon merkezleri</li>
+                    </ul>
+                    <div class="cta-actions">
+                        <a href="tel:+902125550123" class="btn btn-primary">Hemen Ara</a>
+                        <a href="mailto:info@daktelecom.com" class="btn btn-secondary">E-posta Gönder</a>
+                    </div>
+                    <div class="cta-badge">
+                        <i class="fas fa-headset"></i>
+                        <span>7/24 Proje Destek Hattı</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -288,7 +284,7 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <div class="footer-logo">
-                        <img src="logo.png" alt="DAK Logo" style="width: 120px; height: auto; margin-bottom: 15px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <img src="logo.png" alt="DAK Logo" style="width: 120px; height: auto; margin-bottom: 15px;" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                         <div style="display:none; align-items:center; gap:10px;">
                             <i class="fas fa-satellite-dish"></i>
                             <span>DAK Haberleşme</span>
