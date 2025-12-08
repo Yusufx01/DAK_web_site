@@ -473,14 +473,15 @@ img {
 
 .contact-content {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    align-items: start;
 }
 
 .contact-info {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
 }
 
 .info-card {
@@ -520,70 +521,81 @@ img {
     font-size: 0.95rem;
     line-height: 1.6;
 }
-
-/* Contact Form */
-.contact-form {
-    background: var(--light-color);
-    padding: 40px;
-    border-radius: 15px;
-}
-
-.form-group {
-    position: relative;
-    margin-bottom: 30px;
-}
-
-.form-group input,
-.form-group textarea {
-    width: 100%;
-    padding: 15px;
-    border: 2px solid #ddd;
-    border-radius: 8px;
-    font-size: 1rem;
-    transition: border-color var(--transition-speed) var(--transition-timing);
-    background: var(--white);
-    will-change: border-color;
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: var(--primary-color);
-}
-
-.form-group label {
-    position: absolute;
-    left: 15px;
-    top: 15px;
-    color: var(--text-light);
-    transition: all var(--transition-speed) var(--transition-timing);
-    pointer-events: none;
-    will-change: transform;
-}
-
-.form-group input:focus + label,
-.form-group input:valid + label,
-.form-group textarea:focus + label,
-.form-group textarea:valid + label {
-    top: -10px;
-    left: 10px;
-    font-size: 0.85rem;
-    background: var(--light-color);
-    padding: 0 5px;
-    color: var(--primary-color);
-}
-
-.contact-form .btn-primary {
-    width: 100%;
-    background: var(--gradient);
+.contact-cta {
+    background: var(--dark-color);
     color: var(--white);
-    padding: 15px;
-    font-size: 1.1rem;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
 }
 
-.contact-form .btn-primary:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-lg);
+.contact-cta::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(0, 168, 232, 0.25), transparent 50%);
+    z-index: -1;
+}
+
+.contact-cta h3 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.contact-cta p {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.cta-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cta-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.cta-list i {
+    color: var(--secondary-color);
+}
+
+.cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cta-actions .btn {
+    flex: 1;
+    text-align: center;
+    min-width: 160px;
+}
+
+.cta-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    font-weight: 600;
+}
+
+.cta-badge i {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
 }
 
 /* Footer */
@@ -777,5 +789,23 @@ img {
 
     .about-features {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .hero,
+    .project-image img,
+    .service-card,
+    .info-card,
+    .btn {
+        animation: none !important;
+        transition: none !important;
     }
 }
