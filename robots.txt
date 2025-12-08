@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yusufx01.github.io/DAK_web_site/sitemap.xml
+Host: yusufx01.github.io
