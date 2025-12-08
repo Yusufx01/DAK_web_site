@@ -7,9 +7,10 @@ const DOM = {
     sections: document.querySelectorAll('section[id]'),
     statNumbers: document.querySelectorAll('.stat-number'),
     fadeElements: document.querySelectorAll('.service-card, .project-card, .info-card'),
-    contactForm: document.getElementById('contactForm'),
     hero: document.querySelector('.hero')
 };
+
+const TRANSPARENT_PIXEL = 'data:image/gif;base64,R0lGODlhAQABAAAAACw=';
 
 // Mobile Menu Toggle
 DOM.hamburger?.addEventListener('click', () => {
@@ -153,46 +154,6 @@ DOM.fadeElements.forEach(element => {
     fadeObserver.observe(element);
 });
 
-// Contact Form Handling (Optimized)
-DOM.contactForm?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    
-    // Get form values efficiently
-    const formData = new FormData(DOM.contactForm);
-    const data = Object.fromEntries(formData);
-
-    // Create success message
-    const successMessage = document.createElement('div');
-    successMessage.className = 'success-message';
-    successMessage.style.cssText = `
-        background: linear-gradient(135deg, #0066cc 0%, #00a8e8 100%);
-        color: white;
-        padding: 20px;
-        border-radius: 10px;
-        margin-top: 20px;
-        text-align: center;
-        font-weight: 500;
-        animation: fadeInUp 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-    `;
-    successMessage.textContent = '✓ Mesajınız başarıyla gönderildi! En kısa sürede size dönüş yapacağız.';
-
-    // Show success message
-    DOM.contactForm.appendChild(successMessage);
-
-    // Reset form
-    DOM.contactForm.reset();
-
-    // Remove success message after 5 seconds
-    setTimeout(() => {
-        successMessage.style.transition = 'opacity 0.5s ease';
-        successMessage.style.opacity = '0';
-        setTimeout(() => successMessage.remove(), 500);
-    }, 5000);
-
-    // Log form data (In production, this would be sent to a server)
-    console.log('Form submitted:', data);
-});
-
 // Smooth Scroll Enhancement
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
@@ -221,26 +182,43 @@ const handleParallax = throttle(() => {
 window.addEventListener('scroll', handleParallax, { passive: true });
 
 // Lazy Loading for Images (Optimized)
-if ('IntersectionObserver' in window) {
+const lazyImages = document.querySelectorAll('img[loading="lazy"]');
+
+if ('loading' in HTMLImageElement.prototype) {
+    lazyImages.forEach(img => {
+        if (!img.decoding) {
+            img.decoding = 'async';
+        }
+    });
+} else if ('IntersectionObserver' in window && lazyImages.length) {
+    lazyImages.forEach(img => {
+        if (!img.dataset.src) {
+            img.dataset.src = img.src;
+            img.src = TRANSPARENT_PIXEL;
+        }
+    });
+
     const imageObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 const img = entry.target;
-                if (img.dataset.src) {
-                    img.src = img.dataset.src;
-                    img.removeAttribute('data-src');
-                }
+                img.src = img.dataset.src;
+                img.removeAttribute('data-src');
                 img.classList.add('loaded');
                 imageObserver.unobserve(img);
             }
         });
     }, {
-        rootMargin: '50px 0px',
+        rootMargin: '100px 0px',
         threshold: 0.01
     });
 
-    document.querySelectorAll('img').forEach(img => {
-        imageObserver.observe(img);
+    lazyImages.forEach(img => imageObserver.observe(img));
+} else {
+    lazyImages.forEach(img => {
+        if (!img.decoding) {
+            img.decoding = 'async';
+        }
     });
 }
 
